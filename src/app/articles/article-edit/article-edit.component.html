@@ -1,0 +1,40 @@
+<div class="container mt-4">
+  <h2>Edit Article</h2>
+
+  <div *ngIf="errorMessage" class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  <form
+    [formGroup]="articleForm"
+    (ngSubmit)="onSubmit()"
+    class="p-4 border rounded shadow-sm bg-light"
+  >
+    <div class="mb-3">
+      <label class="form-label">Title</label>
+      <input formControlName="title" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Content</label>
+      <textarea
+        formControlName="content"
+        class="form-control"
+        rows="5"
+      ></textarea>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Tags</label>
+      <input formControlName="tags" class="form-control" />
+    </div>
+
+    <button
+      type="submit"
+      class="btn btn-primary w-100"
+      [disabled]="articleForm.invalid || updating"
+    >
+      {{ updating ? "Updating..." : "Update Article" }}
+    </button>
+  </form>
+</div>

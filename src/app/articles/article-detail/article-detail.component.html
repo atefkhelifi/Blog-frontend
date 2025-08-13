@@ -1,0 +1,9 @@
+<div class="article-detail p-4 border rounded shadow-sm">
+  <h2>{{ article?.title }}</h2>
+  <p>{{ article?.content }}</p>
+  <p *ngIf="article?.tags?.length">
+    <strong>Tags:</strong> {{ article?.tags?.join(", ") }}
+  </p>
+
+  <app-comments *ngIf="article?._id" [articleId]="article?._id!"></app-comments>
+</div>

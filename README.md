@@ -1,27 +1,39 @@
-# MeanBlog
+# MEAN Blog Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
+## Description
 
-## Development server
+Angular 16 frontend for a collaborative multi-author blogging platform (MEAN Stack).  
+Provides user authentication, article management, and real-time comments.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## Features
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Login / Registration with JWT authentication
+- Role-based access (Admin, Editor, Writer, Reader)
+- Article listing, detail, create, edit, delete
+- Real-time nested comments via Socket.io
+- Responsive design with Bootstrap
 
-## Build
+---
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Installation
 
-## Running unit tests
+```bash
+git clone https://github.com/atefkhelifi/Blog-frontend.git
+cd frontend
+npm install
+ng serve
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Technologies
 
-## Running end-to-end tests
+Angular 16
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Bootstrap
 
-## Further help
+RxJS
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Socket.io-client
+
+Angular Forms & Reactive Forms

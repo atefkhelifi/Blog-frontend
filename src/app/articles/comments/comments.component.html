@@ -1,0 +1,26 @@
+<div class="comments mt-4">
+  <h5>Comments</h5>
+
+  <form [formGroup]="commentForm" (ngSubmit)="submitComment()" class="mb-3">
+    <textarea
+      class="form-control mb-2"
+      formControlName="content"
+      placeholder="Add a comment"
+    ></textarea>
+    <button
+      type="submit"
+      class="btn btn-primary btn-sm"
+      [disabled]="commentForm.invalid"
+    >
+      Post Comment
+    </button>
+  </form>
+
+  <div *ngFor="let comment of comments" class="mb-2 border p-2 rounded">
+    <small
+      ><strong>{{ comment.author?.username }}</strong> -
+      {{ comment.createdAt | date : "short" }}</small
+    >
+    <p>{{ comment.content }}</p>
+  </div>
+</div>
